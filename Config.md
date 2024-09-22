@@ -2,7 +2,7 @@
 |----------------------------|----------------------------------------------------------------------------------------------------------------------|------------------------------------|
 | **Cooldown**               | Time in seconds that players must wait between trades.                                                                 | `cooldown: 60m`                     |
 
-#### Example Configuration:
+# Example Configuration:
 ```yaml
 wonder_time: "24h"
 ```
